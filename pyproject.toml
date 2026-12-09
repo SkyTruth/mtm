@@ -32,6 +32,7 @@ dependencies = [
     "geoalchemy2>=0.18.0,<0.19",
     "pyarrow>=26.0.0",
     "google-cloud-storage>=3.5,<4",
+    "matplotlib>=3.9,<4",
 ]
 
 [tool.uv]
