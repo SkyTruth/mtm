@@ -269,3 +269,5 @@ def final_cleanup():
 
 if __name__ == "__main__":
     file_copy()
+    final_cleanup()
+    
